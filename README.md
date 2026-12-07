@@ -1,0 +1,57 @@
+# AirworthyGA
+
+Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simulator 2024: GO / CAUTION / NO-GO before every flight.
+
+![AirworthyGA](docs/images/01-status.png)
+
+## Features
+
+- **Airworthy or not:** GO, CAUTION or NO-GO before each flight, with the reasons and what you may still fly: VFR day, VFR night, IFR, known icing.
+- **Logbook:** one airframe per registration with hobbs, tach, engine hours, starts, landings and a timeline of every flight.
+- **Parts that wear:** about 100 parts per aircraft wear by how you fly them: hard landings, shock cooling, overboost, rough strips, cold starts. When one fails, it fails in the aircraft, through Black Square's own failure system.
+- **Squawks:** report, defer (FAA 91.213 / EASA) and fix.
+- **Inspections** by FAA or EASA rules: annual / 100 h, ARC, oil changes, lubrication, ADs and TBO, each with its last and next date.
+- **Engine shop:** clickable engine, compression test, borescope, oil analysis, top overhaul and new cylinders.
+- **Service:** oil and fuel, tyres per wheel, hydraulic and brake fluid, oxygen, battery, engine preheat, chocks and covers, ground icing.
+- **Cockpit state (Baron and Bonanza):** switches, knobs, levers, radios, fuel and payload are kept per aircraft and set again at the next load.
+- **Work orders** in instant, fast or realistic time, with a quote for every job, invoices and a monthly statement per airframe.
+- **On the EFB tablet** in the sim, and on your phone, tablet or browser.
+- Units: US, metric or both.
+
+| | |
+|---|---|
+| ![Engine](docs/images/03-engines.png) | ![Part](docs/images/04-part.png) |
+| ![Maintenance](docs/images/05-maintenance.png) | ![Service](docs/images/06-service.png) |
+| ![Wheel](docs/images/09-wheel.png) | ![Invoices](docs/images/10-fleet-invoices.png) |
+
+## Requirements
+
+- Microsoft Flight Simulator 2024 (Microsoft Store or Steam)
+- Windows 10 or 11 (for the logbook, phone, tablet and browser: BusTie-Link, installed by the setup)
+- At least one supported Black Square aircraft: Baron 58 / 58P / 58TC, Bonanza A36 / A36TC / B36TP, Grand Duke, B60 Duke, Turbine Duke, Commander 114 / 114TC, Caravan (wheels, cargo pod, amphibian, Super Cargomaster)
+
+## Installation
+
+1. Download `AirworthyGA-Setup.exe` from [Releases](../../releases/latest).
+2. Close the sim, run the setup and pick your Community folder. It also installs BusTie-Link if needed. An older AirworthyGA is updated, your logbook stays.
+3. Start the sim, load a supported aircraft and open AirworthyGA on the EFB tablet.
+
+## Phone, tablet and browser
+
+Scan the QR code in the BusTie-Link window with your phone or tablet (same Wi-Fi) and open AirworthyGA there. Add it to the home screen for a full-screen app. More about BusTie-Link: [github.com/dashibo/BusTie-Link-releases](https://github.com/dashibo/BusTie-Link-releases).
+
+## Updates
+
+BusTie-Link checks for updates (you decide when to install). Changes: [CHANGELOG](CHANGELOG.md).
+
+## Feedback
+
+This is a beta. Please open an [issue](../../issues) with a short description of what happened.
+
+## Support
+
+Freeware by kobiwaldi. If you like it: [ko-fi.com/devnull53891](https://ko-fi.com/devnull53891)
+
+## Disclaimer
+
+Not affiliated with Microsoft, Asobo, Black Square or Just Flight. Use at your own risk; for flight simulation only.
