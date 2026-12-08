@@ -2,6 +2,10 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.11.1] - 2026-12-09
+### Fixed
+- The app no longer shows the BETA sign next to its name - 0.11 is a release.
+
 ## [0.11.0] - 2026-12-08
 The first release as Wrench & Wings GA (it includes the unreleased 0.10.0).
 ### Changed
