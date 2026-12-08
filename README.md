@@ -1,8 +1,14 @@
-# AirworthyGA
+<p align="center"><img src="docs/images/logo.svg" width="128" alt="Wrench & Wings GA"></p>
+
+# Wrench & Wings GA
+
+**Fly it. Fix it. Log it.**
+
+*Formerly AirworthyGA.*
 
 Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simulator 2024: GO / CAUTION / NO-GO before every flight.
 
-![AirworthyGA](docs/images/01-status.png)
+![Wrench & Wings GA](docs/images/01-status.png)
 
 ## Features
 
@@ -33,12 +39,12 @@ Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simula
 ## Installation
 
 1. Download `AirworthyGA-Setup.exe` from [Releases](../../releases/latest).
-2. Close the sim, run the setup and pick your Community folder. It also installs BusTie-Link if needed. An older AirworthyGA is updated, your logbook stays.
-3. Start the sim, load a supported aircraft and open AirworthyGA on the EFB tablet.
+2. Close the sim, run the setup and pick your Community folder. It also installs BusTie-Link if needed. An older AirworthyGA or Wrench & Wings GA is updated, your logbook stays.
+3. Start the sim, load a supported aircraft and open Wrench & Wings GA on the EFB tablet.
 
 ## Phone, tablet and browser
 
-Scan the QR code in the BusTie-Link window with your phone or tablet (same Wi-Fi) and open AirworthyGA there. Add it to the home screen for a full-screen app. More about BusTie-Link: [github.com/dashibo/BusTie-Link-releases](https://github.com/dashibo/BusTie-Link-releases).
+Scan the QR code in the BusTie-Link window with your phone or tablet (same Wi-Fi) and open Wrench & Wings GA there. Add it to the home screen for a full-screen app. More about BusTie-Link: [github.com/dashibo/BusTie-Link-releases](https://github.com/dashibo/BusTie-Link-releases).
 
 ## Updates
 

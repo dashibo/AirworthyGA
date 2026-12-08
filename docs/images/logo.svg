@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+	<!-- Wrench & Wings GA logo in colour: wings light grey, wrench in the accent violet (README, store, icons) -->
+	<g fill="#c3c9d0">
+		<path d="M29 25 C21 21 11 20 2 22 C10 23 16 24 20 26 C13 26 8 27 4 30 C12 29 18 29 22 30 C17 31 13 33 10 35 C16 34 22 33 27 33 Z"/>
+		<path d="M35 25 C43 21 53 20 62 22 C54 23 48 24 44 26 C51 26 56 27 60 30 C52 29 46 29 42 30 C47 31 51 33 54 35 C48 34 42 33 37 33 Z"/>
+	</g>
+	<g fill="#a68cf2">
+		<path d="M24.5 11 A7.5 7.5 0 0 1 29.5 3.93 L29.5 11 L34.5 11 L34.5 3.93 A7.5 7.5 0 0 1 39.5 11 A7.5 7.5 0 0 1 32 18.5 A7.5 7.5 0 0 1 24.5 11 Z"/>
+		<rect x="29.8" y="16" width="4.4" height="34" rx="1.8"/>
+		<path fill-rule="evenodd" d="M27 53 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z M29.8 53 a2.2 2.2 0 1 0 4.4 0 a2.2 2.2 0 1 0 -4.4 0 Z"/>
+	</g>
+</svg>

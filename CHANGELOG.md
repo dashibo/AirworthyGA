@@ -1,10 +1,13 @@
 # Changelog
 
-All notable changes to AirworthyGA.
+All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
 ## [0.10.0] - Unreleased
+### Changed
+- New name: Wrench & Wings GA (formerly AirworthyGA) - "Fly it. Fix it. Log it." New logo: pilot wings with a wrench.
+
 ### Added
-- BusTie-Link runs AirworthyGA on the PC: logbook, wear and failures, phone and tablet. One setup installs both, and BusTie-Link starts with the sim.
+- BusTie-Link runs Wrench & Wings GA on the PC: logbook, wear and failures, phone and tablet. One setup installs both, and BusTie-Link starts with the sim.
 - Update check in BusTie-Link (off until you turn it on). SETTINGS shows quietly when a new version is there.
 - Save the cockpit state (Baron and Bonanza): switches, knobs, levers, lights, radios, fuel and payload are kept per aircraft and set again at the next load. SETTINGS > BLACK SQUARE, one switch per aircraft.
 - A new registration becomes a new airframe on its own, once the sim has settled on it - no question in between.
