@@ -2,14 +2,24 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
-## [0.10.0] - Unreleased
+## [0.11.0] - 2026-12-08
+The first release as Wrench & Wings GA (it includes the unreleased 0.10.0).
 ### Changed
-- New name: Wrench & Wings GA (formerly AirworthyGA) - "Fly it. Fix it. Log it." New logo: pilot wings with a wrench.
+- New name: Wrench & Wings GA (formerly AirworthyGA) - "Fly it. Fix it. Log it." New logo: pilot wings with a wrench. Your logbook, your settings and the update channel stay as they are.
 
 ### Added
 - BusTie-Link runs Wrench & Wings GA on the PC: logbook, wear and failures, phone and tablet. One setup installs both, and BusTie-Link starts with the sim.
 - Update check in BusTie-Link (off until you turn it on). SETTINGS shows quietly when a new version is there.
-- Save the cockpit state (Baron and Bonanza): switches, knobs, levers, lights, radios, fuel and payload are kept per aircraft and set again at the next load. SETTINGS > BLACK SQUARE, one switch per aircraft.
+- Save the cockpit state, for every Black Square aircraft: switches, knobs, levers, circuit breakers, lights and dimmers, radios, the battery charge, the tablet's chocks, covers, engine heater and ground power, fuel and payload are kept per aircraft and set again at the next load. Parked with the engines off everything comes back; started on the runway or in the air only the cabin, the lights and the avionics. Where Black Square saves its own state (Commander, Dukes, Caravan), Wrench & Wings leads. SETTINGS > BLACK SQUARE, one switch per aircraft.
+- While the saved cockpit is put back, a banner "Restoring your cockpit" on every page and an EFB notification; then "Cockpit restored" with what was set.
+- Save the parking position: parked with the engines off and the parking brake set, the aircraft is put back on that spot at the next load at the same airport (within 5 NM).
+- Circuit breakers: STATUS > SYSTEMS > BREAKERS lists every breaker by bus, with PUSH IN. A failed part trips its breaker (a worn one now and then); pushed in while still broken it trips again, the second time with a squawk.
+- Speed limits from each variant's manual: flaps (per position, extended and moving), landing gear, Vne, Vno in turbulence and Vmc. From a line in the flight, to wear, to an overspeed inspection squawk, up to a failed flap or gear motor at large exceedances.
+- The engine condition Black Square shows comes from Wrench & Wings: its share of the engine (the cylinders and the engine parts without a failure of their own in the aircraft). ENGINES shows it as BLACK SQUARE next to the full condition, and POWER is what the aircraft really loses.
+- What you do in the Black Square tablet comes back to the logbook, billed like the same job: Repair Engine, Clean Plugs, Recharge Battery, Refill Oxygen, a failure switched off.
+- Oil: worn cylinders, turbo seals and a leaking oil cooler burn more oil. Fuel: the extra fuel of a worn engine, a worn propeller, dirt and insects is really burnt.
+- Propellers drawn with their damage (nicks and dents, a bent blade, broken tips) and insects and dirt, with the right number of blades. A propeller below 30 % vibrates and wears the engine mounts, the vacuum pump and the gyros.
+- Dirt and insects: insects collect in flight low down, in warm air, at dusk and dawn and the faster you fly; dirt on rough strips (mud in the rain) and from the exhaust; salt on water. Rain in flight washes some of it off. SERVICE > CLEAN AIRCRAFT takes it all off.
 - A new registration becomes a new airframe on its own, once the sim has settled on it - no question in between.
 - FLEET: merge an airframe created by mistake into the right one, or delete it (asked first, with a backup).
 - Uninstall in Windows Settings > Apps; your logbook stays.
@@ -18,6 +28,12 @@ All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 - On the EFB tablet the Ko-fi button is a QR code to scan with your phone.
 - EFB tabs get a row of their own when they do not fit.
 - On the EFB tablet nothing scrolls under the tablet's bottom bar any more.
+- ENGINES: the list of engine parts folds away (closed at first, the worst part in one line).
+- MAINTENANCE: tap anywhere on an inspection to perform it; a pressed button shows STARTING until the work has started, and there is always a message.
+- SERVICE: one CLEAN AIRCRAFT for dirt, insects and salt, with its own picture and animation.
+### Fixed
+- Loading an aircraft no longer counts as a takeoff: no "Took off with ice" squawks, landings or wear from the loading screen. Wrongly raised ice squawks are removed once.
+- The cockpit state is set only once you are really flying ("Ready to fly") and never saved from the loading screen. The six overhead cabin lights each keep their own value.
 
 ## [0.9.5] - 2026-12-06
 ### Added
