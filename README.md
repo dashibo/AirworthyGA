@@ -15,6 +15,7 @@ Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simula
 - **Airworthy or not:** GO, CAUTION or NO-GO before each flight, with the reasons and what you may still fly: VFR day, VFR night, IFR, known icing.
 - **Logbook:** one airframe per registration with hobbs, tach, engine hours, starts, landings and a timeline of every flight.
 - **Parts that wear:** about 100 parts per aircraft wear by how you fly them: hard landings, shock cooling, overboost, rough strips, cold starts. When one fails, it fails in the aircraft, through Black Square's own failure system.
+- **Crashes and hard landings:** every touchdown is rated - hard, severe, gear-up or accident. A crash destroys what a crash destroys, drains the fluids and grounds the aircraft (AOG) until you repair it part by part, all at once, or write it off.
 - **Squawks:** report, defer (FAA 91.213 / EASA) and fix.
 - **Inspections** by FAA or EASA rules: annual / 100 h, ARC, oil changes, lubrication, ADs and TBO, each with its last and next date.
 - **Engine shop:** clickable engine, compression test, borescope, oil analysis, top overhaul and new cylinders.

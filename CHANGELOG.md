@@ -2,6 +2,28 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.12.0] - 2026-12-09
+### Added
+- Crashes and hard landings: every touchdown is rated - hard, severe, gear-up or accident - by sink rate, the G peak (measured every frame), gear, bank and pitch, and the sim's own crash detection.
+  - Gear-up landing: the propeller is gone and the engine needs a teardown inspection after the sudden stoppage (NO-GO); until then Black Square's engine runs rough.
+  - Severe landing: gear, attach points and structure take the hit - grounded until the structural inspection.
+  - Accident: engine, propeller, gear, flaps and structure destroyed, avionics shaken, Black Square's engine at 0 %, oil, hydraulic and brake fluid and the fuel run out. The aircraft is AOG.
+- After an accident a red banner on every page, the flight marked ACCIDENT, and one work order for every damaged part plus one for the whole aircraft: repair it part by part, or all at once with MAJOR REPAIR - or write it off and start again with a new airframe (the logbook stays).
+- After the repair the fluids stay empty until you fill them up - or switch on SETTINGS > MAINTENANCE > Refill fluids after an accident repair (off by default). Fuel is always yours.
+- The parking position is forgotten after an accident (SETTINGS, on by default), and the crash site is never saved as one. Saving the parking position is now on for new airframes.
+- Progress bars on REPAIR, REPLACE, FIX, PERFORM and MAJOR REPAIR - a few seconds with instant maintenance times, the real job with fast and realistic times.
+- STATUS > failures opens the list of every failed part, each with OPEN PART to repair or replace it.
+- A circuit breaker that is out is a reason of its own (CAUTION) with OPEN BREAKERS.
+
+### Changed
+- The verdict says GO instead of AIRWORTHY, everywhere the same: GO, CAUTION, NO-GO, AOG. The line under it now says what to do first, e.g. "Check all circuit breakers" or "Fix: Propeller".
+- Repairs clear the Black Square failures by themselves, and push in the breakers their failure had tripped - you never have to go to the tablet for that. Failures set outside Wrench & Wings are taken back while Wrench & Wings leads.
+
+### Fixed
+- After loading another aircraft the app could show - and write into - the aircraft before: the sim still reports the previous aircraft in the menu and the loading screen. Now nothing is shown or written until the flight runs and the aircraft is recognised.
+- A crash landing without gear was rated as a normal gear-up landing and left the engine almost untouched.
+- The engine repair done by Wrench & Wings itself was billed a second time as a Black Square tablet repair.
+
 ## [0.11.1] - 2026-12-09
 ### Fixed
 - The app no longer shows the BETA sign next to its name - 0.11 is a release.
