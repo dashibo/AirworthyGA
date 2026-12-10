@@ -47,7 +47,7 @@ Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simula
 ## Installation
 
 1. Download `AirworthyGA-Setup.exe` from [Releases](../../releases/latest).
-2. Close the sim, run the setup and pick your Community folder. It also installs BusTie-Link if needed. An older AirworthyGA or Wrench & Wings GA is updated, your logbook stays.
+2. Close the sim, run the setup and pick your Community folder. It also installs BusTie-Link if needed (this release includes BusTie-Link 1.2.12). An older AirworthyGA or Wrench & Wings GA is updated, your logbook stays.
 3. Start the sim, load a supported aircraft and open Wrench & Wings GA on the EFB tablet.
 
 ## Phone, tablet and browser
@@ -56,7 +56,7 @@ Scan the QR code in the BusTie-Link window with your phone or tablet (same Wi-Fi
 
 ## Updates
 
-BusTie-Link checks for updates (you decide when to install). Changes: [CHANGELOG](CHANGELOG.md).
+BusTie-Link checks for updates (you decide when to install). A new version shows as a banner in Wrench & Wings, with a bell on SETTINGS. Changes: [CHANGELOG](CHANGELOG.md).
 
 ## Feedback and bug reports
 

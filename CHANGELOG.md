@@ -2,6 +2,14 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.14.1] - 2026-12-11
+### Added
+- Update notice: when a new version of Wrench & Wings is out, a banner shows it at the top (close it with x - it comes back only for a newer version), a small bell swings on the SETTINGS tab, and SETTINGS ends with the UPDATE panel. "What is new" opens the release page - in the sim it opens on your PC.
+
+### Changed
+- Includes BusTie-Link 1.2.12.
+- SETTINGS shows the app version at the bottom in every build.
+
 ## [0.14.0] - 2026-12-10
 ### Added
 - An engine picture for every Black Square type - Baron 58 / 58TC / 58P, Bonanza A36 / A36TC / B36TP, Commander 114 / 114TC, Duke B60 / Grand Duke, Turbine Duke and the Caravans - with exactly the parts that type has, each where it sits on the engine. Tap any part, cylinder, plug, the gearbox or the instruments for its own window.
