@@ -2,6 +2,32 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.14.0] - 2026-12-10
+### Added
+- An engine picture for every Black Square type - Baron 58 / 58TC / 58P, Bonanza A36 / A36TC / B36TP, Commander 114 / 114TC, Duke B60 / Grand Duke, Turbine Duke and the Caravans - with exactly the parts that type has, each where it sits on the engine. Tap any part, cylinder, plug, the gearbox or the instruments for its own window.
+- Turbines (PT6A): the compressor, the combustion chamber, the compressor turbine (CT) and the power turbine (PT) each open their own window - the core's condition, hot starts, time over the ITT limit, stones from rough strips, the last borescope look and their parts.
+- The parts each type really has, after Black Square's own aircraft: standby alternator, standby vacuum pump, pre-oiler, intercooler, cowl flaps, alternate air door, unfeathering accumulator, propeller synchroniser, fuel control unit (FCU), fuel heater, fuel filter, fuel nozzles, chip detector, oil cooler door, inertial separator, compressor bleed valves, fire detector, fire bottle and the electric fuel pumps of each type - each with its life, its Black Square failure, a price and a repair. Your airframes get them with wear from their hours.
+- Borescope on turbines: compressor, combustion liner and fuel nozzles, CT and PT - with a hot section verdict.
+- SETTINGS > DAMAGE: choose who decides what fails in the aircraft - Wrench & Wings leads (full failures), Wrench & Wings only tracks (logbook only, nothing changes in the aircraft) or Black Square leads (Black Square's own random failures, shown as squawks). Switching asks first and says what happens.
+- SEND A BUG REPORT (SETTINGS, and on a page that cannot be drawn): sends the log of the last minutes, the log files, what BusTie-Link shows now and the versions - with an optional description (300 characters) and e-mail. You get a report number. Your user name, computer name, network addresses and access data are removed; the report is kept 90 days.
+- The Turbine Duke's second battery on SERVICE.
+- The version and the build time at the bottom of SETTINGS.
+
+### Changed
+- The propellers carry their real names: maker, blades, diameter, reversing.
+- Duke B60 / Grand Duke: generators instead of alternators. Caravan: PT6A-114A, 675 SHP. Propeller heat on the A36, A36TC and B36TP. Oxygen as Black Square has it (the 58P has none). Caravan and Turbine Duke: one starter-generator per engine.
+- The engine condition is weighed per type, with the new parts.
+- Turbines have no piston rules any more: preheat only below -40 C, no cold-start wear, and HOW ENGINES WEAR shows what wears a turbine.
+- The head shows Sim and BusTie-Link with a dot - green when connected, red when not. "Waiting for the sim" is shown as a warning.
+- Where two columns would cut a text (the EFB tablet), the page is shown in one column - twin engines one under the other.
+
+### Fixed
+- ENGINES of the B36TP and the Turbine Duke could not be drawn, and the page then kept the app without its tabs.
+- A supported aircraft could stay "not supported" after an error while it was recognised - BusTie-Link now tries again and the app says why.
+- After typing in a text field the sim's keyboard (Esc) could stay blocked.
+- The borescope showed cylinders on turbines.
+- Cut texts on the EFB tablet showed a box instead of the end of the text.
+
 ## [0.13.0] - 2026-12-10
 ### Added
 - A loading window on the EFB tablet and in the browser: from the moment the flight runs until your aircraft is recognised, its logbook and failures are set, it is back on its parking spot and the cockpit is restored - with the steps and a progress bar. Nothing is shown in the sim's menu, the hangar or the world map.

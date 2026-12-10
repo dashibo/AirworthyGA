@@ -14,11 +14,12 @@ Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simula
 
 - **Airworthy or not:** GO, CAUTION or NO-GO before each flight, with the reasons and what you may still fly: VFR day, VFR night, IFR, known icing.
 - **Logbook:** one airframe per registration with hobbs, tach, engine hours, starts, landings and a timeline of every flight.
-- **Parts that wear:** about 100 parts per aircraft wear by how you fly them: hard landings, shock cooling, overboost, rough strips, cold starts. When one fails, it fails in the aircraft, through Black Square's own failure system.
+- **Parts that wear:** about 100 parts per aircraft - exactly those its Black Square type has - wear by how you fly them: hard landings, shock cooling, overboost, hot starts, rough strips, cold starts. When one fails, it fails in the aircraft, through Black Square's own failure system.
+- **Damage your way:** Wrench & Wings leads the failures, only keeps the logbook, or lets Black Square's own random failures decide (SETTINGS > DAMAGE).
 - **Crashes and hard landings:** every touchdown is rated - hard, severe, gear-up or accident. A crash destroys what a crash destroys, drains the fluids and grounds the aircraft (AOG) until you repair it part by part, all at once, or write it off.
 - **Squawks:** report, defer (FAA 91.213 / EASA) and fix.
 - **Inspections** by FAA or EASA rules: annual / 100 h, ARC, oil changes, lubrication, ADs and TBO, each with its last and next date.
-- **Engine shop:** clickable engine, compression test, borescope, oil analysis, top overhaul and new cylinders.
+- **Engine shop:** an engine picture for every Black Square type - every part, cylinder and turbine section opens its own window - with compression test, borescope (cylinders, or compressor, combustion, CT and PT on turbines), oil analysis, top overhaul and new cylinders.
 - **Service:** oil and fuel, tyres per wheel, hydraulic and brake fluid, oxygen, battery, engine preheat, chocks and covers, ground icing, CLEAN AIRCRAFT.
 - **Wear you feel:** worn cylinders burn more oil, wear, dirt and insects cost real fuel, a worn propeller shakes the engine. Insects collect low and warm, dirt on rough strips, rain washes some of it off.
 - **Circuit breakers:** every breaker of the aircraft by bus. A failed part trips its breaker - the aircraft does not show it, Wrench & Wings does.
@@ -57,9 +58,11 @@ Scan the QR code in the BusTie-Link window with your phone or tablet (same Wi-Fi
 
 BusTie-Link checks for updates (you decide when to install). Changes: [CHANGELOG](CHANGELOG.md).
 
-## Feedback
+## Feedback and bug reports
 
-Please open an [issue](../../issues) with a short description of what happened.
+Found a bug? SETTINGS > SEND A BUG REPORT sends what is needed to find it, with a report number for you - or open an [issue](../../issues) with a short description of what happened.
+
+**What a bug report sends** (only when you tap SEND): the log of the last minutes and the log files of today and yesterday, what BusTie-Link shows now (aircraft, loading, cockpit state, failures), the versions of Wrench & Wings, BusTie-Link, the sim and Windows, your settings, and your description and e-mail if you give them. Your Windows user name, computer name, network addresses and access data are removed. It goes to the developer's report service (Cloudflare, mail via Resend), is kept 90 days and only used to find and fix the bug.
 
 ## Support
 
