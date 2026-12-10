@@ -2,6 +2,29 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.13.0] - 2026-12-10
+### Added
+- A loading window on the EFB tablet and in the browser: from the moment the flight runs until your aircraft is recognised, its logbook and failures are set, it is back on its parking spot and the cockpit is restored - with the steps and a progress bar. Nothing is shown in the sim's menu, the hangar or the world map.
+- ATC-REGID on FLEET: give an airframe your own name (e.g. D-HAM). Wrench & Wings shows it everywhere instead of the registration it was recognised by. Only a name - the sim, ATC and the recognition keep the registration.
+- Cockpit state: SETTINGS has its own COCKPIT STATE panel - the switch, when it was last saved, SAVE NOW and DELETE. Saving shows a violet "Saving the cockpit", then a green "Cockpit saved" for 2 seconds.
+- The cockpit is saved when you shut down: on the ground, standing, engines off, battery off and parking brake set. Never in flight; a flight left in the middle keeps the state of the last shutdown. A crash is always kept.
+- With "Save the cockpit state" on, the EFB turns Black Square's own State Saving off (Commander, Dukes, Caravan), so only Wrench & Wings brings the cockpit back.
+- "Cockpit restored - not everything" says which levers or switches were not reached (e.g. Propeller lever L, Elevator trim) and stays until you tap it.
+- TELEMETRY: START / STOP RECORDING also switches the log file on and off; the card shows where it is written (the logs folder of the package). Errors are always written there.
+- In the browser, switching to another app of the BusTie-Link bar and back opens the page you came from.
+
+### Changed
+- "Save the cockpit state" is on by default for every aircraft (also for those you have).
+- The aircraft is recognised in a few seconds: the registration is the one the sim reports when the flight starts - no more waiting up to 45 seconds for a later one. A livery whose tail number the sim sets later keeps the registration of its title; give it your own name with ATC-REGID, or merge it on FLEET.
+- Restoring the cockpit is much faster, and the propeller levers and the elevator trim of the Turbine Duke come back.
+- Bonanza A36 / A36TC: only the two main tanks, unless Black Square's tip tank option is on.
+
+### Fixed
+- Caravan and Super Cargomaster: the pages stayed empty after the aircraft was recognised.
+- In MSFS 2024's main menu the last aircraft stayed recognised and the loading window started.
+- Turbine Duke "Boost Pump L / R" and Cargomaster "Reading Lights" breakers showed as out and could not be pushed in - Black Square never wired them to a circuit; they are not listed any more.
+- A yellow "not everything" right after a load although every lever was set.
+
 ## [0.12.0] - 2026-12-09
 ### Added
 - Crashes and hard landings: every touchdown is rated - hard, severe, gear-up or accident - by sink rate, the G peak (measured every frame), gear, bank and pitch, and the sim's own crash detection.

@@ -23,8 +23,10 @@ Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simula
 - **Wear you feel:** worn cylinders burn more oil, wear, dirt and insects cost real fuel, a worn propeller shakes the engine. Insects collect low and warm, dirt on rough strips, rain washes some of it off.
 - **Circuit breakers:** every breaker of the aircraft by bus. A failed part trips its breaker - the aircraft does not show it, Wrench & Wings does.
 - **Speed limits** from each variant's manual: flaps, gear, Vne, Vno and Vmc, from a line in the flight up to a failed flap motor.
-- **Cockpit state (every Black Square aircraft):** switches, knobs, levers, breakers, lights, radios, chocks and covers, fuel and payload are kept per aircraft and set again at the next load - with a banner and an EFB notification while it happens.
+- **Cockpit state (every Black Square aircraft, on by default):** switches, knobs, levers, breakers, lights, radios, chocks and covers, fuel and payload are saved when you shut down (engines off, battery off, parking brake set) and set again at the next load. Black Square's own State Saving is turned off, so only one brings the cockpit back.
 - **Parking position:** park with the engines off and the parking brake set, and the aircraft is put back on that spot at the next load at the same airport.
+- **Loading window:** while the aircraft is recognised, its logbook loaded, it is moved back to its spot and the cockpit restored, a progress window shows each step - on the EFB and in the browser.
+- **Your own name per aircraft (ATC-REGID):** call an airframe D-HAM and Wrench & Wings shows D-HAM everywhere.
 - **Work orders** in instant, fast or realistic time, with a quote for every job, invoices and a monthly statement per airframe.
 - **On the EFB tablet** in the sim, and on your phone, tablet or browser.
 - Units: US, metric or both.
