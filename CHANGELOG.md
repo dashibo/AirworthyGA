@@ -2,6 +2,13 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.15.1] - 2026-12-11
+### Fixed
+- Save the cockpit state works whatever the aircraft's folder is called: the switch list follows the recognised type (e.g. a Black Square aircraft bought from another shop lies in a folder of its own name - nothing was saved, and SAVE NOW said "still being restored").
+
+### Changed
+- Includes BusTie-Link 1.2.14.
+
 ## [0.15.0] - 2026-12-11
 ### Added
 - Black Square TBM 850: recognised by its title (the registration from the sim or the livery), its own engine picture (PT6A-66D: four axial compressor stages, a two-stage power turbine, bleed air for the pressurised cabin, starter and main generator apart, standby generator, aux boost pump, torque limiter, compressor surge margin), its top view and its Hartzell 4-blade propeller.
