@@ -42,7 +42,7 @@ Maintenance and logbook for the Black Square GA fleet in Microsoft Flight Simula
 
 - Microsoft Flight Simulator 2024 (Microsoft Store or Steam)
 - Windows 10 or 11 (for the logbook, phone, tablet and browser: BusTie-Link, installed by the setup)
-- At least one supported Black Square aircraft: Baron 58 / 58P / 58TC, Bonanza A36 / A36TC / B36TP, Grand Duke, B60 Duke, Turbine Duke, Commander 114 / 114TC, Caravan (wheels, cargo pod, amphibian, Super Cargomaster)
+- At least one supported Black Square aircraft: Baron 58 / 58P / 58TC, Bonanza A36 / A36TC / B36TP, Grand Duke, B60 Duke, Turbine Duke, Commander 114 / 114TC, Caravan (wheels, cargo pod, amphibian, Super Cargomaster), TBM 850
 
 ## Installation
 

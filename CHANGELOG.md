@@ -2,6 +2,21 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.15.0] - 2026-12-11
+### Added
+- Black Square TBM 850: recognised by its title (the registration from the sim or the livery), its own engine picture (PT6A-66D: four axial compressor stages, a two-stage power turbine, bleed air for the pressurised cabin, starter and main generator apart, standby generator, aux boost pump, torque limiter, compressor surge margin), its top view and its Hartzell 4-blade propeller.
+- TBM 850: a part for every system Black Square can fail - cabin pressurisation (environmental control unit, safety, outflow and bleed air valves, inflow control unit), the automatic fuel selector, the oxygen isolation valve, gear controller, trim servos, gyros, radar altimeters, terrain and traffic, annunciators, lights and more. Each of its 71 circuit breakers belongs to its part.
+- TBM 850: its own engine damage after Black Square (ITT, torque, Ng, propeller speed, oil temperature, stones by the surface and the inertial separator, starter overheat), its own speeds (flaps 178 / 122 kt, gear down to 178 kt, gear up only below 128 kt, inertial separator below 200 kt; "850 Mode" never counts as flaps) and a hot section inspection at 1,750 h.
+- TBM 850: Save the cockpit state - every switch, breaker, light and de-ice switch, the crash bar first, the radio selector too.
+- A new engine view for every type: the nose or nacelle of the aircraft in its default livery, the cowling cut open, the engine inside as a cutaway. Each part has a number on the picture with a ring that runs down and takes the colour of its wear; the list of the numbers is below (folded - tap to open, then tap a part). The parts under the engine (air filter, alternate air, cowl flaps, inertial separator / ice door, oil cooler door, gauges) with their pictograms.
+- Every save of the cockpit shows "Cockpit saved" with its time - also when a switch is changed while the aircraft is parked and shut down.
+
+### Changed
+- The loading window names its steps: Preparing Flight, Finding Aircraft Type, Searching for registration, Setting up Wrench & Wings, Loading Aircraft state.
+- Save the cockpit state also keeps the sim's own de-ice switches (propeller de-ice, pitot heat) and three-position selectors that set several things at once.
+- The pictograms and info texts of the belly skin, wing spar, firewall and crankshaft / gearbox parts (after an accident).
+- Includes BusTie-Link 1.2.13.
+
 ## [0.14.1] - 2026-12-11
 ### Added
 - Update notice: when a new version of Wrench & Wings is out, a banner shows it at the top (close it with x - it comes back only for a newer version), a small bell swings on the SETTINGS tab, and SETTINGS ends with the UPDATE panel. "What is new" opens the release page - in the sim it opens on your PC.
