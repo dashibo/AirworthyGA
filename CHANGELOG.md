@@ -2,6 +2,20 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.15.2] - 2026-12-11
+**Hotfix**
+
+### Fixed
+- Engine page in the sim tablet: the numbered rings of the part list filled the whole row and hid the part names - now small rings with the names, for every engine type.
+- Turbine hot starts (Black Square Caravan, TBM 850, Turbine Duke, Bonanza B36TP): a hot start above Black Square's limit no longer gets lost - its engine damage stays, and at 100 % the engine fails and is shown as ENGINE DESTROYED, with a squawk "Engine destroyed - hot start" (engine overhaul before the next flight).
+- Above the start limit of the flight manual (e.g. 1000 C for 5 s) the hot section wears and a squawk asks for a hot section inspection (borescope).
+
+### Added
+- A note on the engine card when the engine is destroyed but still runs: the MSFS option "Disable Engine Stress Damage" (Options - Assistance - Realism) stops the sim from failing the engine.
+
+### Changed
+- Includes BusTie-Link 1.2.15.
+
 ## [0.15.1] - 2026-12-11
 ### Fixed
 - Save the cockpit state works whatever the aircraft's folder is called: the switch list follows the recognised type (e.g. a Black Square aircraft bought from another shop lies in a folder of its own name - nothing was saved, and SAVE NOW said "still being restored").
