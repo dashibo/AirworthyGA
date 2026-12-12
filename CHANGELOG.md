@@ -2,6 +2,30 @@
 
 All notable changes to Wrench & Wings GA (formerly AirworthyGA).
 
+## [0.15.3] - 2026-12-12
+### Added
+- FERRYSYSTEM page (with the FerrySystems24k ferry kit): a picture of the cabin of each type with the kit drawn in (ferry tank, pump module, lines, selector). Tap a number for the part name and its row (life, replace / repair). The pump, bus, flow and cabin tanks, the kit's own verdict, ferry squawks and ferry service jobs (fuel screen, fuel sample, line pressure, pump flow test, tank cleaning, GPU), each with its own pictogram and a progress bar while it runs.
+- Engine view: the parts are named left and right of the engine with a line to the part, and every name and ring can be tapped. The assemblies are grouped (ignition, propeller, fuel system, turbocharger, oil and cooling): one name and ring, the worst part wins.
+- Engine view: each cylinder ring shows the worst of its group (piston by compression, spark plugs by life and fouling). The whole cylinder head takes the colour of its temperature. Rings that turn yellow, orange or red pulse gently (red faster).
+- Engine service panel under the engine picture (folds, closed by default): borescope, oil analysis, compression, trend, oil filter cut, magneto check (piston) / power check (turbine), each with its own animation. Folded, it names what needs a look.
+- SERVICE: a walk-around (engine bay, exhaust, propeller, intake) and engine and long-term service jobs.
+- Preheat card for turbines (recommended from -30 C, required below -40 C), with a thermometer and the oil temperature in the units of the settings.
+- A cool start counts: a start with cold oil now wears the engine a little from about +10 C down, rising to a full cold start at the preheat limit (more with single grade oil). The flight log notes "cool start - oil cold".
+- The part window shows LIFE LEFT as a ring; the cylinder window lists piston / cylinder and spark plugs.
+
+### Changed
+- Inspections: a checklist sheet instead of the clipboard; the sheet turns green when the inspection is complete and red / orange / yellow when something is open.
+- SQUAWKS: the list of fixed squawks folds (closed by default, the head names the newest).
+- Propellers with 4 blades are drawn as an X.
+- Temperatures follow the units of the settings everywhere (Celsius, Fahrenheit or both).
+- Performance: the page and its overlay are only redrawn when something changed; the EFB app asks for the state only when it changed, and the animation timer stops while the app is paused.
+- Brakes: hard braking counts from the start of the deceleration (not only from 31 kt), scaled by the energy, and is sampled faster on the ground once the parking brake is released.
+- Includes BusTie-Link 1.2.16.
+
+### Fixed
+- Save the cockpit state (Black Square Commander 114): the magneto key is put back before the ignition - the ignition stayed off after a cold load.
+- Save the cockpit state: trim and throttle positions no longer count as changed by a tiny difference; the heading bug is no longer saved.
+
 ## [0.15.2] - 2026-12-11
 **Hotfix**
 
